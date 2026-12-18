@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+<rect width="960" height="640" fill="#141003"/>
+<text x="48" y="48" fill="#f7f0d8" font-family="sans-serif" font-size="26" font-weight="bold">ARA 1799 — Central Sport Hub</text>
+<text x="48" y="76" fill="#cfc29a" font-family="sans-serif" font-size="15">The 99 agents of family 17xx (ara1700–ara1798) on the stadium ring, coloured by language</text>
+<circle cx="330" cy="330" r="235" fill="none" stroke="#4a3d14" stroke-width="2"/>
+<circle cx="330" cy="330" r="183" fill="none" stroke="#4a3d14" stroke-width="2"/>
+<circle cx="330" cy="330" r="132" fill="none" stroke="#4a3d14" stroke-width="2"/>
+<circle cx="330.0" cy="95.0" r="6" fill="#38bdf8"><title>ara1700 Estrategista · Futebol · Go · port 17000</title></circle>
+<circle cx="341.6" cy="147.1" r="6" fill="#a78bfa"><title>ara1701 Football Formation Lab · TypeScript · port 17010</title></circle>
+<circle cx="346.7" cy="199.5" r="6" fill="#4ade80"><title>ara1702 Match Momentum Tracker · Python · port 17020</title></circle>
+<circle cx="374.5" cy="99.2" r="6" fill="#fb923c"><title>ara1703 Training Load Planner · Rust · port 17030</title></circle>
+<circle cx="376.0" cy="152.6" r="6" fill="#38bdf8"><title>ara1704 Running Pace Calculator · Go · port 17040</title></circle>
+<circle cx="371.1" cy="205.0" r="6" fill="#a78bfa"><title>ara1705 Marathon Planner · TypeScript · port 17050</title></circle>
+<circle cx="417.3" cy="111.8" r="6" fill="#4ade80"><title>ara1706 Trail Running Notebook · Python · port 17060</title></circle>
+<circle cx="408.8" cy="164.5" r="6" fill="#fb923c"><title>ara1707 Cycling Power Lab · Rust · port 17070</title></circle>
+<circle cx="394.0" cy="215.0" r="6" fill="#38bdf8"><title>ara1708 Bike Fit Notebook · Go · port 17080</title></circle>
+<circle cx="457.1" cy="132.3" r="6" fill="#a78bfa"><title>ara1709 Swimming Stroke Lab · TypeScript · port 17090</title></circle>
+<circle cx="438.7" cy="182.4" r="6" fill="#4ade80"><title>ara1710 Open Water Swim Planner · Python · port 17100</title></circle>
+<circle cx="414.6" cy="229.2" r="6" fill="#fb923c"><title>ara1711 Triathlon Race Planner · Rust · port 17110</title></circle>
+<circle cx="492.2" cy="159.9" r="6" fill="#38bdf8"><title>ara1712 Strength Training Log · Go · port 17120</title></circle>
+<circle cx="464.7" cy="205.6" r="6" fill="#a78bfa"><title>ara1713 Powerlifting Meet Planner · TypeScript · port 17130</title></circle>
+<circle cx="432.1" cy="247.0" r="6" fill="#4ade80"><title>ara1714 Olympic Lifting Notebook · Python · port 17140</title></circle>
+<circle cx="521.4" cy="193.7" r="6" fill="#fb923c"><title>ara1715 Cross Training Circuit Builder · Rust · port 17150</title></circle>
+<circle cx="485.8" cy="233.4" r="6" fill="#38bdf8"><title>ara1716 Yoga Flow Planner · Go · port 17160</title></circle>
+<circle cx="446.0" cy="267.8" r="6" fill="#a78bfa"><title>ara1717 Pilates Core Planner · TypeScript · port 17170</title></circle>
+<circle cx="543.8" cy="232.4" r="6" fill="#4ade80"><title>ara1718 Mobility and Stretching Lab · Python · port 17180</title></circle>
+<circle cx="501.2" cy="264.6" r="6" fill="#fb923c"><title>ara1719 Injury Prevention Checklist · Rust · port 17190</title></circle>
+<circle cx="455.7" cy="290.9" r="6" fill="#38bdf8"><title>ara1720 Recovery Score Notebook · Go · port 17200</title></circle>
+<circle cx="558.4" cy="274.6" r="6" fill="#a78bfa"><title>ara1721 Sports Nutrition Planner · TypeScript · port 17210</title></circle>
+<circle cx="510.5" cy="298.2" r="6" fill="#4ade80"><title>ara1722 Hydration Planner · Python · port 17220</title></circle>
+<circle cx="460.8" cy="315.4" r="6" fill="#fb923c"><title>ara1723 Tennis Match Notebook · Rust · port 17230</title></circle>
+<circle cx="564.7" cy="318.8" r="6" fill="#38bdf8"><title>ara1724 Tennis Serve Lab · Go · port 17240</title></circle>
+<circle cx="513.3" cy="332.9" r="6" fill="#a78bfa"><title>ara1725 Padel Tactics Board · TypeScript · port 17250</title></circle>
+<circle cx="461.2" cy="340.4" r="6" fill="#4ade80"><title>ara1726 Beach Tennis Planner · Python · port 17260</title></circle>
+<circle cx="562.6" cy="363.4" r="6" fill="#fb923c"><title>ara1727 Volleyball Rotation Lab · Rust · port 17270</title></circle>
+<circle cx="509.4" cy="367.5" r="6" fill="#38bdf8"><title>ara1728 Beach Volleyball Notebook · Go · port 17280</title></circle>
+<circle cx="456.8" cy="365.1" r="6" fill="#a78bfa"><title>ara1729 Basketball Playbook · TypeScript · port 17290</title></circle>
+<circle cx="552.1" cy="406.9" r="6" fill="#4ade80"><title>ara1730 Basketball Shot Chart · Python · port 17300</title></circle>
+<circle cx="499.1" cy="400.8" r="6" fill="#fb923c"><title>ara1731 Futsal Tactics Board · Rust · port 17310</title></circle>
+<circle cx="447.9" cy="388.4" r="6" fill="#38bdf8"><title>ara1732 Handball Playbook · Go · port 17320</title></circle>
+<circle cx="533.5" cy="447.5" r="6" fill="#a78bfa"><title>ara1733 Rugby Set Piece Planner · TypeScript · port 17330</title></circle>
+<circle cx="482.6" cy="431.5" r="6" fill="#4ade80"><title>ara1734 American Football Play Caller · Python · port 17340</title></circle>
+<circle cx="434.7" cy="409.7" r="6" fill="#fb923c"><title>ara1735 Baseball Scorebook · Rust · port 17350</title></circle>
+<circle cx="507.6" cy="483.9" r="6" fill="#38bdf8"><title>ara1736 Softball Lineup Planner · Go · port 17360</title></circle>
+<circle cx="460.6" cy="458.6" r="6" fill="#a78bfa"><title>ara1737 Golf Round Notebook · TypeScript · port 17370</title></circle>
+<circle cx="417.7" cy="428.1" r="6" fill="#4ade80"><title>ara1738 Golf Handicap Tracker · Python · port 17380</title></circle>
+<circle cx="475.3" cy="514.7" r="6" fill="#fb923c"><title>ara1739 Table Tennis Lab · Rust · port 17390</title></circle>
+<circle cx="433.9" cy="481.0" r="6" fill="#38bdf8"><title>ara1740 Badminton Footwork Planner · Go · port 17400</title></circle>
+<circle cx="397.6" cy="442.9" r="6" fill="#a78bfa"><title>ara1741 Squash Rally Notebook · TypeScript · port 17410</title></circle>
+<circle cx="437.7" cy="538.9" r="6" fill="#4ade80"><title>ara1742 Climbing Route Log · Python · port 17420</title></circle>
+<circle cx="403.5" cy="497.9" r="6" fill="#fb923c"><title>ara1743 Bouldering Project Planner · Rust · port 17430</title></circle>
+<circle cx="375.0" cy="453.7" r="6" fill="#38bdf8"><title>ara1744 Mountaineering Planner · Go · port 17440</title></circle>
+<circle cx="396.2" cy="555.5" r="6" fill="#a78bfa"><title>ara1745 Hiking Trail Planner · TypeScript · port 17450</title></circle>
+<circle cx="370.4" cy="508.8" r="6" fill="#4ade80"><title>ara1746 Orienteering Lab · Python · port 17460</title></circle>
+<circle cx="350.8" cy="459.9" r="6" fill="#fb923c"><title>ara1747 Adventure Race Planner · Rust · port 17470</title></circle>
+<circle cx="352.3" cy="563.9" r="6" fill="#38bdf8"><title>ara1748 Kayak and Canoe Notebook · Go · port 17480</title></circle>
+<circle cx="335.8" cy="513.2" r="6" fill="#a78bfa"><title>ara1749 Stand-Up Paddle Planner · TypeScript · port 17490</title></circle>
+<circle cx="325.8" cy="461.5" r="6" fill="#4ade80"><title>ara1750 Surf Session Log · Python · port 17500</title></circle>
+<circle cx="307.7" cy="563.9" r="6" fill="#fb923c"><title>ara1751 Skateboarding Trick Log · Rust · port 17510</title></circle>
+<circle cx="301.0" cy="511.0" r="6" fill="#38bdf8"><title>ara1752 BMX and Dirt Jump Planner · Go · port 17520</title></circle>
+<circle cx="301.0" cy="458.4" r="6" fill="#a78bfa"><title>ara1753 Parkour Movement Planner · TypeScript · port 17530</title></circle>
+<circle cx="263.8" cy="555.5" r="6" fill="#4ade80"><title>ara1754 Gymnastics Routine Builder · Python · port 17540</title></circle>
+<circle cx="267.3" cy="502.2" r="6" fill="#fb923c"><title>ara1755 Diving Score Calculator · Rust · port 17550</title></circle>
+<circle cx="277.2" cy="450.6" r="6" fill="#38bdf8"><title>ara1756 Figure Skating Notebook · Go · port 17560</title></circle>
+<circle cx="222.3" cy="538.9" r="6" fill="#a78bfa"><title>ara1757 Ski and Snowboard Planner · TypeScript · port 17570</title></circle>
+<circle cx="235.8" cy="487.3" r="6" fill="#4ade80"><title>ara1758 Martial Arts Training Log · Python · port 17580</title></circle>
+<circle cx="255.4" cy="438.4" r="6" fill="#fb923c"><title>ara1759 Judo Throw Notebook · Rust · port 17590</title></circle>
+<circle cx="184.7" cy="514.7" r="6" fill="#38bdf8"><title>ara1760 Brazilian Jiu-Jitsu Planner · Go · port 17600</title></circle>
+<circle cx="207.8" cy="466.6" r="6" fill="#a78bfa"><title>ara1761 Boxing Round Planner · TypeScript · port 17610</title></circle>
+<circle cx="236.2" cy="422.3" r="6" fill="#4ade80"><title>ara1762 Muay Thai Camp Planner · Python · port 17620</title></circle>
+<circle cx="152.4" cy="483.9" r="6" fill="#fb923c"><title>ara1763 Fencing Bout Notebook · Rust · port 17630</title></circle>
+<circle cx="184.1" cy="441.0" r="6" fill="#38bdf8"><title>ara1764 Archery Score Lab · Go · port 17640</title></circle>
+<circle cx="220.4" cy="402.9" r="6" fill="#a78bfa"><title>ara1765 Shooting Sports Notebook · TypeScript · port 17650</title></circle>
+<circle cx="126.5" cy="447.5" r="6" fill="#4ade80"><title>ara1766 Equestrian Training Log · Python · port 17660</title></circle>
+<circle cx="165.8" cy="411.4" r="6" fill="#fb923c"><title>ara1767 Chess Training Planner · Rust · port 17670</title></circle>
+<circle cx="208.6" cy="380.8" r="6" fill="#38bdf8"><title>ara1768 Go and Board Games Lab · Go · port 17680</title></circle>
+<circle cx="107.9" cy="406.9" r="6" fill="#a78bfa"><title>ara1769 Esports Team Planner · TypeScript · port 17690</title></circle>
+<circle cx="153.3" cy="378.8" r="6" fill="#4ade80"><title>ara1770 Speedrunning Split Tracker · Python · port 17700</title></circle>
+<circle cx="201.2" cy="357.0" r="6" fill="#fb923c"><title>ara1771 Darts Score Calculator · Rust · port 17710</title></circle>
+<circle cx="97.4" cy="363.4" r="6" fill="#38bdf8"><title>ara1772 Billiards and Snooker Notebook · Go · port 17720</title></circle>
+<circle cx="147.3" cy="344.5" r="6" fill="#a78bfa"><title>ara1773 Bowling Score Lab · TypeScript · port 17730</title></circle>
+<circle cx="198.4" cy="332.1" r="6" fill="#4ade80"><title>ara1774 Fishing Tournament Notebook · Python · port 17740</title></circle>
+<circle cx="95.3" cy="318.8" r="6" fill="#fb923c"><title>ara1775 Sailing Race Planner · Rust · port 17750</title></circle>
+<circle cx="147.8" cy="309.7" r="6" fill="#38bdf8"><title>ara1776 Rowing Erg Lab · Go · port 17760</title></circle>
+<circle cx="200.4" cy="307.1" r="6" fill="#a78bfa"><title>ara1777 Dragon Boat and Outrigger Planner · TypeScript · port 17770</title></circle>
+<circle cx="101.6" cy="274.6" r="6" fill="#4ade80"><title>ara1778 Weightlifting Technique Video Log · Python · port 17780</title></circle>
+<circle cx="155.0" cy="275.6" r="6" fill="#fb923c"><title>ara1779 Referee Decision Notebook · Rust · port 17790</title></circle>
+<circle cx="207.1" cy="283.0" r="6" fill="#38bdf8"><title>ara1780 Coach Session Planner · Go · port 17800</title></circle>
+<circle cx="116.2" cy="232.4" r="6" fill="#a78bfa"><title>ara1781 Youth Sports Planner · TypeScript · port 17810</title></circle>
+<circle cx="168.4" cy="243.4" r="6" fill="#4ade80"><title>ara1782 Paralympic Sports Guide · Python · port 17820</title></circle>
+<circle cx="218.2" cy="260.6" r="6" fill="#fb923c"><title>ara1783 Women in Sport Atlas · Rust · port 17830</title></circle>
+<circle cx="138.6" cy="193.7" r="6" fill="#38bdf8"><title>ara1784 Brazilian Sport Notebook · Go · port 17840</title></circle>
+<circle cx="187.7" cy="214.4" r="6" fill="#a78bfa"><title>ara1785 Olympic Games Explorer · TypeScript · port 17850</title></circle>
+<circle cx="233.3" cy="240.7" r="6" fill="#4ade80"><title>ara1786 World Cup Notebook · Python · port 17860</title></circle>
+<circle cx="167.8" cy="159.9" r="6" fill="#fb923c"><title>ara1787 Stadium and Arena Atlas · Rust · port 17870</title></circle>
+<circle cx="212.2" cy="189.6" r="6" fill="#38bdf8"><title>ara1788 Sports Data Lab · Go · port 17880</title></circle>
+<circle cx="252.0" cy="224.0" r="6" fill="#a78bfa"><title>ara1789 Fantasy League Planner · TypeScript · port 17890</title></circle>
+<circle cx="202.9" cy="132.3" r="6" fill="#4ade80"><title>ara1790 Sports Betting Odds Explainer · Python · port 17900</title></circle>
+<circle cx="240.9" cy="169.8" r="6" fill="#fb923c"><title>ara1791 Ticket and Matchday Planner · Rust · port 17910</title></circle>
+<circle cx="273.4" cy="211.2" r="6" fill="#38bdf8"><title>ara1792 Fan Chant and Culture Notebook · Go · port 17920</title></circle>
+<circle cx="242.7" cy="111.8" r="6" fill="#a78bfa"><title>ara1793 Sports Photography Planner · TypeScript · port 17930</title></circle>
+<circle cx="272.8" cy="155.9" r="6" fill="#4ade80"><title>ara1794 Sports Glossary Trilingual · Python · port 17940</title></circle>
+<circle cx="296.9" cy="202.6" r="6" fill="#fb923c"><title>ara1795 Ultimate Frisbee Playbook · Rust · port 17950</title></circle>
+<circle cx="285.5" cy="99.2" r="6" fill="#38bdf8"><title>ara1796 Season Calendar Planner · Go · port 17960</title></circle>
+<circle cx="306.8" cy="148.2" r="6" fill="#a78bfa"><title>ara1797 Tournament Bracket Builder · TypeScript · port 17970</title></circle>
+<circle cx="321.7" cy="198.7" r="6" fill="#4ade80"><title>ara1798 League Table Calculator · Python · port 17980</title></circle>
+<text x="330" y="326" text-anchor="middle" fill="#facc15" font-family="sans-serif" font-size="58" font-weight="bold">99</text>
+<text x="330" y="356" text-anchor="middle" fill="#cfc29a" font-family="sans-serif" font-size="16">agents · 1700–1798</text>
+<rect x="660" y="180" width="16" height="16" rx="4" fill="#38bdf8"/>
+<text x="688" y="194" fill="#f7f0d8" font-family="sans-serif" font-size="17">Go — 25 agents</text>
+<rect x="660" y="206" width="240" height="12" rx="6" fill="#2a2108"/>
+<rect x="660" y="206" width="60.6" height="12" rx="6" fill="#38bdf8"/>
+<rect x="660" y="258" width="16" height="16" rx="4" fill="#a78bfa"/>
+<text x="688" y="272" fill="#f7f0d8" font-family="sans-serif" font-size="17">TypeScript — 25 agents</text>
+<rect x="660" y="284" width="240" height="12" rx="6" fill="#2a2108"/>
+<rect x="660" y="284" width="60.6" height="12" rx="6" fill="#a78bfa"/>
+<rect x="660" y="336" width="16" height="16" rx="4" fill="#4ade80"/>
+<text x="688" y="350" fill="#f7f0d8" font-family="sans-serif" font-size="17">Python — 25 agents</text>
+<rect x="660" y="362" width="240" height="12" rx="6" fill="#2a2108"/>
+<rect x="660" y="362" width="60.6" height="12" rx="6" fill="#4ade80"/>
+<rect x="660" y="414" width="16" height="16" rx="4" fill="#fb923c"/>
+<text x="688" y="428" fill="#f7f0d8" font-family="sans-serif" font-size="17">Rust — 24 agents</text>
+<rect x="660" y="440" width="240" height="12" rx="6" fill="#2a2108"/>
+<rect x="660" y="440" width="58.2" height="12" rx="6" fill="#fb923c"/>
+<text x="660" y="520" fill="#cfc29a" font-family="sans-serif" font-size="14">hub: ara1799 · 127.0.0.1:17990 · Rust</text>
+<text x="48" y="612" fill="#cfc29a" font-family="sans-serif" font-size="13">generated by the code itself from the embedded catalog · deterministic</text>
+</svg>
